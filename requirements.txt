@@ -1,0 +1,3 @@
+# IP Geolocation Tool - Dependencies
+
+requests>=2.31.0    # For HTTP API requests
